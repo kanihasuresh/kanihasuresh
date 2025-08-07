@@ -1,4 +1,5 @@
 ## Hi there 👋
+![Spiral](https://github.com/Mayur-Pagote/README_Design_Kit/blob/main/public/Assets/Spiral.png)
 
 <!--
 **kanihasuresh/kanihasuresh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
